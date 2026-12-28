@@ -1,0 +1,13 @@
+{
+  "name": "facetime-server",
+  "version": "1.0.0",
+  "description": "WebSocket signaling server for Facetime mod",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.14.2",
+    "express": "^4.18.2"
+  }
+}

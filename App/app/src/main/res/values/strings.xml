@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Facetime</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="call">Call</string>
+    <string name="hang_up">Hang Up</string>
+    <string name="toggle_camera">Toggle Camera</string>
+    <string name="connecting">Connecting...</string>
+    <string name="in_call">In Call</string>
+    <string name="incoming_call">Incoming Call</string>
+    <string name="answer">Answer</string>
+    <string name="decline">Decline</string>
+    <string name="camera_permission_required">Camera permission is required</string>
+</resources>

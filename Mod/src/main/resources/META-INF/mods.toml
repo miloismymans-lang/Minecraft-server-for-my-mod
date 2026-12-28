@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[49,)"
+license="MIT"
+issueTrackerURL="https://github.com/facetime/issues"
+
+[[mods]]
+modId="facetime"
+version="1.0.0"
+displayName="Facetime Mod"
+description='''
+A Minecraft mod that allows players to video call with mobile app users using in-game phones and virtual cameras.
+'''
+logoFile="logo.png"
+
+[[dependencies.facetime]]
+    modId="forge"
+    mandatory=true
+    versionRange="[68.0,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.facetime]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.26.4]"
+    ordering="NONE"
+    side="BOTH"
